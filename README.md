@@ -5,6 +5,12 @@
 
 Projeto de Analytics desenvolvido para analisar simulações de crédito e identificar padrões de desistência relacionados ao aumento das taxas de juros.
 
+
+## Dor do cliente
+
+O cliente demonstra interesse em contratar crédito e realiza uma simulação considerando as condições apresentadas. Porém, ao avançar para a contratação, pode se deparar com uma taxa de juros diferente da simulada, gerando surpresa, insegurança e frustração por não ter conhecimento prévio de que essas condições poderiam sofrer alterações.
+
+
 ## Problema de negócio
 
 Durante o processo de simulação de crédito, o cliente pode encontrar alterações nas taxas apresentadas até o momento da contratação. Essa diferença pode gerar dúvidas, frustração e desistência.
