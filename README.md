@@ -13,7 +13,10 @@ O cliente demonstra interesse em contratar crédito e realiza uma simulação co
 
 ## Problema de negócio
 
-Durante o processo de simulação de crédito, o cliente pode encontrar alterações nas taxas apresentadas até o momento da contratação. Essa diferença pode gerar dúvidas, frustração e desistência.
+A desistência de clientes durante o processo de contratação pode representar perda de oportunidades que gera valor financeiro, redução da conversão de simulações em contratos e impacto nos resultados do negócio.
+
+A análise busca investigar se existe uma relação entre o aumento das taxas de juros e o percentual de desistência.
+
 
 O objetivo da análise é investigar a relação entre o aumento das taxas e o comportamento dos clientes nas simulações.
 
