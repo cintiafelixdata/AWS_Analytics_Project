@@ -1,27 +1,53 @@
-# AWS Analytics - Customer Experience
+
+# Análise de Crédito | Python, SQL e Power BI
 
 ## Sobre o projeto
 
-Projeto de Engenharia de Analytics voltado à análise da experiência do cliente, utilizando serviços AWS e ferramentas de análise de dados.
+Projeto de Analytics desenvolvido para analisar simulações de crédito e identificar padrões de desistência relacionados ao aumento das taxas de juros.
 
-## Problemas de negócio
+## Problema de negócio
 
-1. Desistência na contratação de crédito devido à divergência nas taxas apresentadas.
-2. Dificuldade de acesso ao atendimento e demora na resolução das solicitações.
+Durante o processo de simulação de crédito, o cliente pode encontrar alterações nas taxas apresentadas até o momento da contratação. Essa diferença pode gerar dúvidas, frustração e desistência.
+
+O objetivo da análise é investigar a relação entre o aumento das taxas e o comportamento dos clientes nas simulações.
 
 ## Objetivo
 
-Analisar dados para identificar oportunidades de melhoria na experiência do cliente e nos resultados do negócio.
+Analisar os dados das simulações de crédito, identificar padrões de contratação e desistência e gerar informações que possam apoiar decisões de negócio.
 
-## Tecnologias
+## Tecnologias utilizadas
 
-- Python
-- SQL
-- Amazon S3
-- Amazon Athena
-- Amazon QuickSight
-- GitHub
+- Python: execução e processamento dos dados.
+- Pandas: tratamento e organização dos dados.
+- SQL: consultas, filtros e agregações.
+- SQLite: armazenamento dos dados.
+- Power BI: criação de indicadores e visualizações.
+- Git e GitHub: versionamento e publicação do projeto.
 
-## Dados
+## Principais resultados
 
-Serão utilizados dados baseados em dores reais dos clientes e desafios do negócio.
+- 500 simulações analisadas.
+- 258 contratações.
+- 242 desistências.
+- 77,67% de desistência na faixa de aumento de taxa acima de 0,50.
+
+## Possível solução de negócio
+
+Implementar um alerta informativo em destaque durante a simulação de crédito, comunicando ao cliente que as taxas de juros podem sofrer alterações conforme as condições de mercado e as políticas de crédito da instituição.
+
+A mensagem deve esclarecer que as condições apresentadas são referenciais e podem mudar até a efetivação da contratação.
+
+### Exemplo de comunicação
+
+"Atenção: as taxas de juros estão sujeitas a alterações. As condições apresentadas nesta simulação são referenciais e poderão sofrer mudanças até a contratação. Consulte as condições atualizadas antes de prosseguir."
+
+## Conclusão
+
+A análise permitiu identificar uma concentração maior de desistências na faixa com maior aumento de taxa.
+
+A proposta de comunicação preventiva busca aumentar a transparência, alinhar as expectativas dos clientes e investigar oportunidades para melhorar a experiência durante a contratação de crédito.
+
+## Observação
+
+Os dados utilizados neste projeto são simulados e destinados a fins de estudo e demonstração.
+
